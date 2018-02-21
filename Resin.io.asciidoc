@@ -1,0 +1,8 @@
+TIP: https://resin.io/
+
+*Resin.io* is a (to the best of my knowledge) a IoT platform virtualization provider. I.e. it provides the ability to manage and deploy software to IoT devices.
+
+== About *Resin.io*
+TIP: https://blog.alexellis.io/resin-io-test-drive/[Take Resin.io for a test-drive (blog)]
+
+Talks about how to use *Resin.io*.
