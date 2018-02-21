@@ -1,2 +1,4 @@
 This is the part of the library where knowledge is collected from different sources as needed and discovered throughout this project.
 
+== Other Similar Projects
+https://blog.alexellis.io/environmental-monitoring-dashboard/[Create an Environmental Monitoring Dashboard (blog)]
