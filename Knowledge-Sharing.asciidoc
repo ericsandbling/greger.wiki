@@ -1,0 +1,2 @@
+This is the part of the library where knowledge is collected from different sources as needed and discovered throughout this project.
+
