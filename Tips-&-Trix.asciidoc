@@ -1,0 +1,4 @@
+== Removing Sensitive Data from Git Repository
+TIP: _Source:_ https://help.github.com/articles/removing-sensitive-data-from-a-repository/[Removing sensitive data from a repository @ *GitHub*]
+
+Ensure privacy and usability of code.
