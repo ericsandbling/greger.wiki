@@ -5,3 +5,5 @@ https://blog.alexellis.io/environmental-monitoring-dashboard/[Create an Environm
 
 == General
 https://iot.mozilla.org/wot/[Web Thing API (Mozilla)]
+
+https://45royale.com/blog/wordpress-github/[Using WordPress with GitHub]
