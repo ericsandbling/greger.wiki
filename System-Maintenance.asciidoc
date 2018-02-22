@@ -10,3 +10,8 @@ https://resin.io/[Resin.io] is a (to the best of my knowledge) a IoT platform vi
 TIP: https://blog.alexellis.io/resin-io-test-drive/[Take Resin.io for a test-drive (blog)]
 
 Talks about how to use *Resin.io*.
+
+=== Docker
+Docker is a software technology providing operating-system-level virtualization also known as containers, promoted by the company Docker, Inc.footnote:[https://en.wikipedia.org/wiki/Docker_(software)]
+
+* https://www.raspberrypi.org/blog/docker-comes-to-raspberry-pi/[Docker and Raspberry Pi]
