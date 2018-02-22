@@ -14,5 +14,6 @@ Talks about how to use *Resin.io*.
 === Docker
 Docker is a software technology providing operating-system-level virtualization also known as containers, promoted by the company Docker, Inc.footnote:[https://en.wikipedia.org/wiki/Docker_(software)]
 
+* https://docs.docker.com/engine/understanding-docker/[Understanding Docker]
 * https://www.raspberrypi.org/blog/docker-comes-to-raspberry-pi/[Docker and Raspberry Pi]
 * https://blog.alexellis.io/getting-started-with-docker-on-raspberry-pi/[Tutorial by Alex Ellis]
