@@ -2,3 +2,6 @@
 TIP: _Source:_ https://help.github.com/articles/removing-sensitive-data-from-a-repository/[Removing sensitive data from a repository @ *GitHub*]
 
 Ensure privacy and usability of code.
+
+== Prepare RPi SD-card on ChromeBook
+http://analphabetoftech.blogspot.se/2016/05/how-to-prepare-raspberry-pi-sd-card-on.html
